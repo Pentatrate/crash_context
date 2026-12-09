@@ -1,8 +1,13 @@
 {
 	"id": "crash_context",
 	"name": "Crash Context",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"author": "Pentatrate",
 	"description": "Provides the code snippet around the crashing line.",
-	"config": {}
+	"config": {},
+    "depends": {
+		"beatblock-plus": ">=2.0.0",
+		"utilitools": ">=1.3.26"
+	},
+    "conflicts": {}
 }

@@ -24,6 +24,6 @@ times = 1
 [patches.pattern]
 match_indent = true
 pattern = '''local message = loc.get('crashBody')'''
-payload = '''utilitools.context()'''
+payload = '''modlog(mods.crash_context, utilitools.context())'''
 position = "after"
 target = "main.lua"

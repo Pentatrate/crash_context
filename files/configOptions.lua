@@ -24,16 +24,28 @@ return {
 		tooltips = { short = "The amount of lines to show before and after the crashing line" },
 		default = 3
 	},
-	fullStack = {
-		type = "bool",
-		name = "Full Stack",
-		tooltips = { short = "Shows context for the full stack" },
-		default = false
+	stackSize = {
+		type = "int",
+		name = "Stack Size",
+		tooltips = { short = "Shows the context for multiple files in the stack traceback" },
+		default = 1
 	},
 	lineNumbers = {
 		type = "bool",
 		name = "Line Numbers",
 		tooltips = { short = "Prepends Line Numbers for each line" },
+		default = false
+	},
+	dumpVars = {
+		type = "bool",
+		name = "Dump Variables",
+		tooltips = { short = "Dumps parameters and local variables for each function call" },
+		default = false
+	},
+	showPatches = {
+		type = "bool",
+		name = "Show Patches",
+		tooltips = { short = "Prepends symbols indicating patched lines" },
 		default = false
 	}
 }
