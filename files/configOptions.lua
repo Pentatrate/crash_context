@@ -28,24 +28,24 @@ return {
 		type = "int",
 		name = "Stack Size",
 		tooltips = { short = "Shows the context for multiple files in the stack traceback" },
-		default = 1
+		default = 4
 	},
 	lineNumbers = {
 		type = "bool",
 		name = "Line Numbers",
 		tooltips = { short = "Prepends Line Numbers for each line" },
-		default = false
+		default = true
 	},
 	dumpVars = {
 		type = "bool",
 		name = "Dump Variables",
 		tooltips = { short = "Dumps parameters and local variables for each function call" },
-		default = false
+		default = true
 	},
 	showPatches = {
 		type = "bool",
 		name = "Show Patches",
 		tooltips = { short = "Prepends symbols indicating patched lines" },
-		default = false
+		default = true
 	}
 }
